@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Hubot+Sans:ital,wght@0,200..900;1,200..900&display=swap');
+
+@font-face {
+    font-family: 'ALK Sanet';
+    src: url('./assets/font/alk-sanet.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: 'cups';
+    src: url('./assets/font/caps.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'pantonmtav3';
+    src: url('./assets/font/pantonmtav3-bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    // font-family: Arial, Helvetica, sans-serif;
+}
+
+*{
+    list-style-type: none;
+}
+
+
+.hero_text{
+    font-family: "Hubot Sans", sans-serif;
+    font-weight: 400;
+    background: linear-gradient(100deg, blue, red); 
+    background-clip: text;
+    color: transparent;
+}
+
